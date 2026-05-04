@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Chatzzeria</title>
+</head>
+<body>
+
+    <header id="cabecalho" class="container">
+        <img src="img/logotipo.svg" alt="Logo">
+    </header>
+
+    <main id="conteudo_principal" class="container">
+
+        <form id="formChat">
+
+            <div id="div_conversa"></div>
+
+            <footer id="footer_pergunta">
+
+                <!-- Botão microfone -->
+                <button type="button">
+                    <img src="img/microfone.svg" alt="Microfone">
+                </button>
+
+                <!-- Campo de texto -->
+                <textarea id="pergunta" placeholder="Faça uma pergunta"></textarea>
+
+                <!-- Botão enviar (CORRIGIDO) -->
+                <button type="submit" id="btnEnviar">
+                    <img src="img/enviar.svg" alt="Enviar">
+                </button>
+
+            </footer>
+
+        </form>
+
+        <div id="div_resultados_ocr" style="margin-top: 20px; text-align: center; display: none;"></div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

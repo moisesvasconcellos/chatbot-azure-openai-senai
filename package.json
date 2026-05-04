@@ -1,0 +1,17 @@
+{
+  "name": "chatbot-azure-openai-senai",
+  "version": "1.0.0",
+  "description": "Projeto didático de chatbot com Azure OpenAI",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Moises Vasconcellos",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2"
+  }
+}
